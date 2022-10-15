@@ -2,5 +2,6 @@
 
 Para verificar la conectividad debemos hacer un ping a la IP del PC en la misma VLAN, para este caso usamos la del servicio técnico, por lo que usaremos los PC 0, 4 y 8. Desde el PC 0 en la command prompt hacemos ping 190.38.55.3 y ping 190.38.55.4.
 
-![image](https://user-images.githubusercontent.com/87861344/195967856-7fa57009-eefc-47e5-a762-9066b14a270d.png)
+![image](https://user-images.githubusercontent.com/87861344/195968009-2674f503-2bbd-4395-9b27-2262e91b3046.png)
+
 
