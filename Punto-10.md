@@ -4,3 +4,4 @@ Para verificar que Telnet es posible, realizamos un test desde un computador cua
 
 
 
+![WhatsApp Image 2022-10-14 at 11 38 20 PM](https://user-images.githubusercontent.com/93276000/195970088-d0d82def-548f-4139-8257-6cea23b154e9.jpeg)
