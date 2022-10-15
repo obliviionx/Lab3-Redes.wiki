@@ -8,6 +8,7 @@ Por otro lado, para verificar la puerta de enlace utilizamos el comando ipconfig
 ![image](https://user-images.githubusercontent.com/87861344/195968125-cb7598db-477f-4c73-b0ac-20077d042a8d.png)
 
 Y como no hay una interconexión de las VLANs, al colocar el comando no nos va a salir información de los PCs conectados a diferentes VLANs.
+
 ![image](https://user-images.githubusercontent.com/87861344/195968369-89ea6f1b-ee55-42ee-a0aa-6b23f487df7c.png)
 
 
